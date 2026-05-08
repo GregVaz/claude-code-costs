@@ -1,13 +1,20 @@
 {
   "name": "claude-code-costs",
-  "version": "1.0.1",
-  "description": "Analyze Claude Code conversation costs with interactive visualizations",
+  "version": "2.0.0",
+  "description": "Analyze Claude Code costs with per-tool, per-model and per-branch attribution. Plan vs API comparison.",
   "main": "index.js",
   "bin": {
     "claude-code-costs": "./index.js"
   },
+  "files": [
+    "index.js",
+    "src/",
+    "README.md",
+    "banner.png"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "test": "node test/smoke.js"
   },
   "keywords": [
     "claude",
